@@ -1,5 +1,5 @@
 ```markdown
-# FreshAFODRLS v7 — AoI-Aware Autonomic DRL Fog Scheduling
+# FreshAFODRLS — AoI-Aware Autonomic DRL Fog Scheduling
 
 Official implementation and revision workspace (`FreshFog v7`) for our manuscript on freshness-gain reward structures, update supersession, and autonomic provisioning in resource-constrained IoT-Fog networks.
 
